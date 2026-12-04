@@ -4,7 +4,7 @@ extern crate rocket;
 use rocket::serde::Deserialize;
 use rocket::{fairing::AdHoc, State};
 
-use rand::prelude::{ThreadRng, RngCore};
+use rand::prelude::{RngCore, ThreadRng};
 use std::fs::File;
 use std::io;
 use std::io::prelude::*;
